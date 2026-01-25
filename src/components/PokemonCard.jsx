@@ -1,0 +1,15 @@
+
+export default function PokemonCard({ pokemon }) {
+
+    const pokemonImage = pokemon ? pokemon.sprites.other["official-artwork"].front_default : null;
+    const pokemonName = pokemon ? pokemon.name : null;
+
+    return (
+        <div className="pokemon-card">
+            <img src={pokemonImage} alt={pokemonName + " card"} className="pokemon-img"/>
+            <div>
+                <p className="pokemon-name">{pokemonName}</p>
+            </div>
+        </div>
+    )
+}
