@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react"
+import PokemonCard from "./PokemonCard";
 
 export default function Main() {
 
@@ -15,12 +16,9 @@ export default function Main() {
                 const newPokemon = await fetch(`https://pokeapi.co/api/v2/pokemon/${randomId}`)
                     .then(response => response.json())
                     .then(data => data);
-                console.log(`Generated id: ${randomId}`);
                 newPokemons.add(newPokemon);
-                console.log(newPokemons)
             }
             setPokemons(newPokemons);
-            console.log(newPokemons);
         }
 
         fetchPokemons();
@@ -29,7 +27,10 @@ export default function Main() {
 
     return (
         <main>
-            <div>
+            <div className="main">
+                {[...pokemons].map((pokemon, index) =>
+                    <PokemonCard pokemon={pokemon} key={index} />
+                )}
             </div>
         </main>
     )
