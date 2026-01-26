@@ -6,7 +6,7 @@ export default function Header({ score, highScore }) {
             <div className="header">
                 <div>
                     <h1>Memory Card Game</h1>
-                    <p>Don't click the same card twice!</p>
+                    <h2>Don't click the same card twice!</h2>
                 </div>
                 <div className="score-board">
                     <p>Score: {score}</p>
