@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import Header from './components/Header'
 import Main from './components/Main'
-import './App.css'
+import "./styles/layout.css"
 
 function App() {
 
