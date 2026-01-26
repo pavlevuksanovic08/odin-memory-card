@@ -1,0 +1,41 @@
+@font-face {
+    font-family: "Pokemon";
+    src: url("../assets/Pokemon Solid.ttf") format("truetype");
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.score-board {
+    width: 10vw;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+h1 {
+    margin: 1.5rem 0;
+    font-family: "Pokemon", sans-serif;
+    font-size: 4rem;
+    color: #FFCB05;
+    -webkit-text-stroke: 2px #3C5AA6;
+}
+
+.header p {
+    font-family: "Pokemon", sans-serif;
+    font-size: 1.5rem;
+    color: #FFCB05;
+    -webkit-text-stroke: 1px #3C5AA6;
+}
+
+.score-board p {
+    margin: 0;
+    padding: 0;
+    font-family: "Pokemon", sans-serif;
+    font-size: 1.2rem;
+    color: #FFCB05;
+    -webkit-text-stroke: 1px #3C5AA6;
+}
