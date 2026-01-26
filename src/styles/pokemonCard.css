@@ -1,0 +1,30 @@
+body {
+    --border-radius: 7px;
+}
+
+.pokemon-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.pokemon-img {
+    background-color: #5ca0aa;
+    border-radius: var(--border-radius) var(--border-radius) 0 0;
+}
+
+.pokemon-name {
+    background-color: #287485;
+}
+
+.pokemon-card p {
+    margin: 0;
+    padding: 0.75rem;
+    text-align: center;
+    border-radius: 0 0 var(--border-radius) var(--border-radius);
+    color: white;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
